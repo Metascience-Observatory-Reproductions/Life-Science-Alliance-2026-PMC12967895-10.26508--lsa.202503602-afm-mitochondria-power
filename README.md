@@ -12,6 +12,10 @@
 
 Ekaterina O. Zorikova, Sabita Chourasia, Irit Rosenhek-Goldian, Sidney R. Cohen, Semen V. Nesterov, Atan Gross. "Bridging nanomechanics and bioenergetics of single mitochondria by atomic force microscopy". *Life Science Alliance* 2026, 9(5): e202503602. DOI: [10.26508/lsa.202503602](https://doi.org/10.26508/lsa.202503602). Europe PMC: [PMC12967895](https://europepmc.org/article/PMC/PMC12967895).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Source Data for Figure 1 (`LSA-2025-03602_SdataF1.2.xlsx` and `..._SdataF1.4.xlsx`, one sheet each, 30 rows x 4 columns). The Figure 1 legend says of panels E and G: "(each point represent data for a single mitochondrion)" and "Panels (E, G): per-mitochondrion scatter; n = 30 mitochondria per condition (three biological replicates)." It ends: "Source Data: per-mitochondrion values underlying all plots are provided in the accompanying Source Data file." The Methods (Fluctuation time series and PSD) state: "The integrated power over 0-20 Hz (trapezoidal rule) was used as the primary summary metric." The Data Availability statement reads: "All data supporting the findings of this study are available within the article and its supplementary information files."
@@ -178,7 +182,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated.** None in the article.
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
